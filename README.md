@@ -1,13 +1,12 @@
-# Customer-Segmentation-Analysis-
-# 🛍️ Customer Segmentation Analysis
+#  Customer Segmentation Analysis
 
-## 📌 Project Overview
+##  Project Overview
 
 This project focuses on **customer segmentation** for an e-commerce company using unsupervised machine learning. By analyzing customer behavior and purchasing patterns, we group customers into meaningful clusters, enabling personalized marketing strategies and better business decision-making.
 
 ---
 
-## 🎯 Objective
+##  Objective
 
 To perform customer segmentation using **K-Means Clustering**, allowing the business to:
 - Identify distinct groups based on purchasing behavior
@@ -16,7 +15,7 @@ To perform customer segmentation using **K-Means Clustering**, allowing the busi
 
 ---
 
-## 📂 Dataset
+##  Dataset
 
 - **Source**: [Mall Customers Dataset](https://www.kaggle.com/datasets/vjchoudhary7/customer-segmentation-tutorial)
 - **Attributes**:  
@@ -28,7 +27,7 @@ To perform customer segmentation using **K-Means Clustering**, allowing the busi
 
 ---
 
-## 🛠️ Tools & Technologies Used
+##  Tools & Technologies Used
 
 - **Python**
 - **Pandas** – Data manipulation
@@ -38,7 +37,7 @@ To perform customer segmentation using **K-Means Clustering**, allowing the busi
 
 ---
 
-## 🔍 Project Workflow
+##  Project Workflow
 
 ### 1. Data Exploration
 - Understand the structure and characteristics of the dataset
@@ -61,7 +60,7 @@ To perform customer segmentation using **K-Means Clustering**, allowing the busi
 
 ---
 
-## 📊 Results & Insights
+##  Results & Insights
 
 - Identified clear customer segments (e.g., high income–low spenders, low income–high spenders, etc.)
 - Helped determine where to focus loyalty rewards and where to improve engagement
@@ -69,7 +68,7 @@ To perform customer segmentation using **K-Means Clustering**, allowing the busi
 
 ---
 
-## 🧠 Learning Outcomes
+##  Learning Outcomes
 
 - Gained hands-on experience with **K-Means Clustering**
 - Practiced **data cleaning**, **exploratory data analysis**, and **visual storytelling**
@@ -77,5 +76,5 @@ To perform customer segmentation using **K-Means Clustering**, allowing the busi
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
